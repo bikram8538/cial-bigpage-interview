@@ -1,0 +1,346 @@
+html,body{
+  overflow-x: hidden !important;
+}
+body{
+  background: #F7F7F7 !important;
+}
+h1, h2{
+  color: #333333 !important;
+}
+.bg-purple {
+  background: #9d00ff;
+}
+img {
+  max-width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* Banner */
+.sec-cnt{
+  color: #666666 !important;
+}
+.banner{
+  padding: 100px 0 80px 0;
+}
+.banner p {
+  max-width: 550px;
+  width: 100%;
+}
+
+.user,
+.socials {
+  padding-left: 0;
+  margin: 0;
+  list-style: none;
+}
+footer{
+  background: #0F172A !important;
+
+}
+.footer-icon {
+  max-width: 15px;
+}
+.footer-icon img {
+  max-width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+footer form button{
+  width: fit-content !important;
+}
+.form-control{
+  border-radius: 0 !important;
+}
+.user li {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.user li a i {
+  color: white;
+}
+
+footer h5 {
+  margin-bottom: 32px;
+}
+
+.btn-cs {
+  display: block;
+  padding: 10px 25px;
+  border-radius: 100px;
+  color: black;
+  font-weight: bold;
+  border: 3px solid transparent;
+  transition: 0.3s all ease-in-out;
+  width: fit-content;
+}
+.btn-cs:hover {
+  transform: scale(1.02);
+}
+.btn-cs-primary {
+  border-color: #2F80ED;
+}
+
+.btn-cs-secondary {
+  border-color: #FF5A5F;
+}
+.btn-cs-white {
+  border-color: white;
+  color: white;
+}
+/* Welcome */
+
+h2 {
+  position: relative;
+}
+h2::before {
+  content: "";
+  position: absolute;
+  height: 5px;
+  width: 50px;
+  border-radius: 100px;
+  background: red;
+  top: -8px;
+}
+.welcome h2::before {
+  left: 0;
+}
+.nevy-circle {
+  position: absolute;
+  top: 50%;
+  left: -30%;
+  transform: translateX(50%) translateY(-50%);
+  bottom: 0;
+  height: 400px;
+  width: 500px;
+  border-radius: 100vh 80vh 80vh 80vh;
+  background: #E9EAF6;
+  z-index: -1;
+}
+.what-we-do h2::before, .our-team-exparts h2::before, .our-client h2::before{
+  left: 50%;
+  transform: translateX(-50%);
+}
+.wwd-badge {
+  max-width: 60px;
+  margin: 0 auto;
+}
+.wwd-cards .card {
+  border-radius: 16px;
+  overflow: hidden;
+  cursor: pointer;
+}
+.wwd-cards .card-body {
+  background: #1C3D5A;
+  transition: 0.3s all ease;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  cursor: pointer;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+.wwd-cards .card-body:hover {
+  background: #FF5A5F;
+}
+
+.sec-img-grid figure {
+  padding: 0 !important;
+  margin: 0 !important;
+  position: relative;
+}
+.sec-img-grid .left figure img {
+  object-fit: cover;
+}
+.sec-img-grid .left figure:first-child img{
+  aspect-ratio: 3/4;
+  width: 250px;
+}
+.sec-img-grid .left figure:last-child img{
+  aspect-ratio: 1;
+  width: 250px;
+}
+.sec-img-grid .right figure img{
+    aspect-ratio: 1;
+  width: 250px;
+  overflow: hidden;
+}
+
+.review{
+    background: #FF5A5F;
+}
+.review .card{
+    background: transparent;
+    border: none;
+}
+.review .card-body{
+    background: transparent;
+}
+.expert-img{
+    width: fit-content;
+    padding: 8px;
+    border: 2px solid #2F80ED;
+    margin: 0 auto;
+    border-radius: 50%;
+}
+.our-experts-card figure{
+    max-width: 150px;
+    border-radius: 50%;
+    aspect-ratio: 1;
+    overflow: hidden;
+    margin: 0 auto;
+
+}
+.our-experts-card figure img{
+    object-fit: cover;
+    max-width: 100%;
+    height: 100%;
+}
+.our-experts-card .card-title{
+  color: #666666 !important;
+}
+.our-experts-card .card-text{
+  color: #333333 !important;
+}
+.our-experts-card .card{
+  width: fit-content;
+  background: transparent !important;
+}
+.expert-socials li{
+  /*padding: 4px;*/
+  height: 30px;
+  width: 30px;
+  background: #2F80ED !important;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.expert-socials li a{
+  font-size: 15px;
+  color: #ffffff !important
+}
+.clients-swiper .card-text{
+    max-width: 750px;
+    width: 100%;
+    margin: 0 auto;
+}
+.clients-swiper figure{
+    border-radius: 50vh;
+    aspect-ratio: 3/2;
+    overflow: hidden;
+    width: 150px;
+    margin: 0 auto;
+}
+.clients-swiper figure img{
+    object-fit: cover;
+    max-width: 100%;
+    height: 100%;
+}
+.red-circle{
+    position: absolute;
+    height: 15px;
+    width: 15px;
+    background: white;
+    padding: 10px;
+    border: 10px solid red;
+    top: 30%;
+    left: 35%;
+    border-radius: 50%;
+}
+.blue-circle{
+    position: absolute;
+    height: 40px;
+    width: 40px;
+    padding: 15px;
+    border: 10px solid blue;
+    top: 25%;
+    right: 35%;
+    border-radius: 50%;
+}
+/*.instagram{
+    max-width: 200px !important;
+    width: 100% !important;
+    margin: 0 auto;
+}*/
+
+.clients-swiper .card{
+  background: inherit; !important;
+}
+
+/*Client*/
+
+.client-card figure{
+  max-width: 200px;
+  aspect-ratio: 3/2;
+  border-radius: 1000px;
+}
+.client-card figure img{
+  max-width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* SWIPER */
+.client-swiper {
+  position: relative;
+  max-width: 750px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+
+
+/* DECORATIVE CIRCLES */
+.client-next, .client-prev{
+  position: absolute;
+  border-radius: 50%;
+  top: 40% !important;
+  transform: translateY(-50%) !important;
+}
+
+.client-prev{
+  left: 27% !important;
+  border: 10px solid #FF5A5F;
+  width: 35px !important;
+  height: 35px !important;
+}
+
+.client-next {
+  right: 27% !important;
+  border: 10px solid #2F80ED;
+  width: 50px !important;
+  height: 50px !important;
+}
+
+/* PAGINATION (RECTANGLE STYLE) */
+.swiper-button-next, .swiper-button-prev{
+  color: transparent !important;
+}
+.swiper-pagination-bullet {  
+  width: 50px !important;
+  height: 6px;
+  border-radius: 0px !important;
+  background: #FF5A5F !important;
+  opacity: 1;
+}
+
+.swiper-pagination-bullet-active {
+  background: #2F80ED !important;
+}
+@media screen and (max-width: 768px){
+  
+  .client-prev{
+  left: 15% !important;
+}
+.client-next {
+  right: 15% !important;
+}
+.our-experts-card figure{
+    max-width: 90px;
+    width: 100%}
+}
+
+@media screen and (max-width: 576px){
+.client-card figure{
+  max-width: 150px;}  
+}
